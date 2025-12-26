@@ -1,0 +1,29 @@
+const form = document.getElementById("registerForm");
+const message = document.getElementById("message");
+
+form.addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  const fname = document.getElementById("fname").value.trim();
+  const lname = document.getElementById("lname").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value.trim();
+
+  if (fname === "" || lname === "" || email === "" || password === "") {
+    message.style.color = "red";
+    message.textContent = "Fadlan buuxi dhammaan meelaha";
+    return;
+  }
+
+  if (!email.endsWith("@gmail.com")) {
+    message.style.color = "red";
+    message.textContent = "Email waa inuu noqdaa @gmail.com";
+    return;
+  }
+
+  // Save name (si welcome.html u arko)
+  localStorage.setItem("userName", fname);
+
+  // Redirect
+  window.location.href = "welcome.html";
+});

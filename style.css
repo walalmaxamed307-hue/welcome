@@ -1,0 +1,158 @@
+/* universal selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial,helvetica, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+}
+header {
+    background-color: #0078ff;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+}
+header h1 {
+    margin-bottom: 10px;
+}
+header nav a {
+    color: white;
+    margin: 0 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    color: aquamarine;
+}
+main {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    justify-content: center;
+    gap: 20px;
+}
+main section {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    max-width: 300px;
+    padding: 15px;
+    text-align: center;
+}
+
+main section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px 0;
+}
+main section h2 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #0078ff;
+}
+main section p {
+    font-size: 1em;
+    color: #333;
+}
+footer {
+    background-color: #0078ff;
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+    text-align: center;
+    margin-top: 20px;
+    
+}
+section h4 {
+    color: #aa1831;
+    font-size: bold;
+    
+}
+div {
+    padding: 10px 20px;
+    margin: 10px 20px;
+    color: #151313;
+}
+h3{
+    color: #0078ff;
+    font-size: medium;
+    margin-bottom: 10px;
+
+
+}
+h5{
+    color: #0078ff;
+    font-size: medium;
+    margin: bottom 10px;
+    
+ }
+ 
+
+  div form{
+    margin:auto,15px;
+    font-family: 'Courier New', Courier, monospace;
+     
+    
+ }
+ bottom:hover{
+    background-color: #0078ff;
+
+ }
+
+  cursor:pointer{
+    color: #0078ff;
+
+         }
+         body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    height: 100vh;
+  }
+         container {
+  background-color: white;
+  padding: 30px;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+ 
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100px;
+  padding: 10px;
+  background-color: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #5a67d8;
+}
+
+#message {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2 id="welcomeText"></h2>
+
+  <p>
+    Ku soo dhawoow website-kan. Halkaan waxaad ka bilaabi kartaa
+    barashada web development, is diiwaangelin, iyo horumarinta
+    xirfadahaaga mustaqbalka.
+  </p>
+
+  <form>
+    <input type="text" placeholder="Write something...">
+    <button type="button">Submit</button>
+  </form>
+</div>
+
+<script>
+  const name = localStorage.getItem("userName");
+  document.getElementById("welcomeText").textContent =
+    "Ku soo dhawoow " + (name ? name : "User");
+</script>
+
+</body>
+</html>
